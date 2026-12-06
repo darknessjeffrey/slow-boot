@@ -1,4 +1,6 @@
 #!/usr/bin/env bash
+# Made by Lucifer
+# Telegram: @LuciferXFighter
 # slow-boot
 # Problem: your computer takes too long to start, and you do not know why.
 # This script shows total boot time and lists the 15 services that slow
